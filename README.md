@@ -8,7 +8,7 @@ spatio-temporal feature engineering.
 | Metric | Value |
 |---|---|
 | Public leaderboard R² | 0.914 |
-| Public leaderboard rank | 2,200 / 10,631 teams (top 21%) |
+| Public leaderboard rank | 2,200 / 10,631 teams  |
 
 ## Dataset
 - `train.csv`: ~77K rows with `geohash`, `day`, `timestamp`, `RoadType`,
